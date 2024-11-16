@@ -1,1 +1,3 @@
-Welcome to the coleta-superdot-backend wiki!
+Seja bem vindo ao backend do sistema de coleta SuperDot.
+
+Aqui na Wiki, há uma documentação geral projeto. Os detalhes de implementação, quando necessários, estão comentados no próprio código do projeto.
